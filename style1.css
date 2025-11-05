@@ -1,0 +1,205 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/* section -1 */
+.social-icons a {
+    transition: color 0.2s;
+    font-size: 15px;
+    
+}
+.social-icons i:hover {
+    color: red;
+}
+.section1{
+    height: 60px;
+}
+/* section 2 */
+.join{
+    margin-top: 40px;
+}
+.section2{
+    height: 90px;
+}
+
+.bg11{
+    background-color: white;
+}
+
+
+
+
+/* section 3*/
+.bg4{
+    background: url(../images/Background/Screenshot\ 2025-09-02\ 134212.png);
+    background-position: center;
+    background-size: cover;
+    height: 25vh;
+     
+}
+/* section-4 */
+.discover button:hover{
+    background-color: white;
+    color:red;
+}
+
+
+/* section -5 */
+.bg1{
+    background-image: url(../images/Background/aerial-view-of-stadium-aerial-cityscape-top-view-.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 85vh;
+      
+}
+.stadium{
+    padding-top:145px;
+}
+
+
+
+.learn-more a:hover {
+    color: red; 
+}
+
+.card-text {
+    color: #333;
+    font-size: 14px;
+}
+ .card-title:hover{
+    color: blue;
+}
+
+
+/* sectio-6 */
+
+.section-6{
+     margin-top: 1250px;
+}
+.last-text{
+    font-size: 13px;
+}
+
+
+/* section -7 */
+.section-7{
+     background-color: #edf1fc;
+}
+.icon {
+    width: 40px;
+    height: 40px;
+    fill: #c8102e;
+}
+
+.underline{
+    height: 2px;
+    width: 50px;
+}
+/* section -8 */
+
+.bg2{
+    background-image: url(../images/Background/multiethnic-soccer-team.jpg);
+    background-size: cover;
+    height: 60vh;
+    background-position: center;
+    /* opacity: 0.8; */
+}
+
+.team-football{
+    padding-top: 65px;
+
+}
+.join-our button:hover{
+    color: red;
+    background-color: white;
+}
+
+/* section-9 */
+.bg3{
+    background-color: #edf1fc;
+}
+
+/* section -10 */
+.last-content{
+    background-color: black;
+}
+.Sign1{
+    width: 100%;
+
+}
+
+.heading{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.paragraph{
+    font-size: 14px;
+}
+
+/* tab-view */
+
+@media(min-width:768px){
+
+
+    /* section-3 */
+.bg4{
+   
+ height: 50vh;
+     
+}
+/* sec-4 */
+.practice1 img{
+    height: 400px;
+}
+
+/* section-6 */
+
+.section-6{
+    margin-top: 320px;
+    }
+
+.manager img{
+    height: 500px;
+    margin-top: 30px;
+
+}    
+
+/* section -8 */
+.join-btn:hover{
+    background-color: transparent;
+}
+
+.Sign1{
+    width: 60%;
+    
+}
+}
+
+
+/* desktop-view */
+
+@media(min-width:992px){
+    /* section-3 */
+        .bg4{
+   
+    height: 75vh;
+     
+}
+.socce img{
+    height: 350px;
+}
+
+.manager img{
+height: 400px;
+
+
+} 
+.Sign1{
+    width: 100%;
+    
+}
+
+}
+
+
